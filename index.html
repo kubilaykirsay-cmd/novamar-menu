@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2a55">
+  <meta name="description" content="NOVA MAR Balıkçı (Adana) menüsü. Karataş'tan Gelen Lezzet.">
+  <title>NOVA MAR Balıkçı · Menü</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="menu.json" as="fetch" crossorigin>
+</head>
+<body>
+  <header class="ust">
+    <img class="logo" src="images/logo.webp" alt="NOVA MAR Balıkçı logosu" width="132" height="132" fetchpriority="high">
+    <h1>NOVA MAR <span>Balıkçı</span></h1>
+    <p class="slogan">Karataş'tan Gelen Lezzet</p>
+  </header>
+
+  <nav class="sekmeler" aria-label="Menü kategorileri">
+    <a href="#porsiyonlar">Porsiyonlar</a>
+    <a href="#kilogramlik">Kilogramlık</a>
+    <a href="#icecekler">İçecekler</a>
+  </nav>
+
+  <main id="menu">
+    <p class="durum">Menü yükleniyor…</p>
+    <noscript><p class="durum">Menüyü görmek için JavaScript'i açın.</p></noscript>
+  </main>
+
+  <footer class="alt">
+    <h2>Bize ulaşın</h2>
+    <address>100. Yıl, Fazlı Meto Bulvarı No: 38/A<br>Adana</address>
+    <div class="baglantilar">
+      <a class="dugme sari" href="tel:+905417413908">Ara: 0541 741 39 08</a>
+      <a class="dugme" href="https://wa.me/905417413908" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="dugme" href="https://www.instagram.com/novamarbalik/" target="_blank" rel="noopener">Instagram: @novamarbalik</a>
+    </div>
+    <p class="kaynak"><a href="kaynaklar.html">Fotoğraf kaynakları ve lisanslar</a></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

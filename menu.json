@@ -1,0 +1,38 @@
+{
+  "paraBirimi": "₺",
+  "not": "Fiyatlar gel al fiyatlarıdır.",
+  "kategoriler": [
+    {
+      "id": "porsiyonlar",
+      "ad": "Porsiyonlar",
+      "urunler": [
+        { "ad": "Balık Ekmek", "aciklama": "Ekmek arası balık.", "fiyat": 250, "gorsel": "images/balik-ekmek.webp", "temsili": true },
+        { "ad": "1 Porsiyon Hamsi Tava", "aciklama": "Salata ve turşu ile.", "fiyat": 350, "gorsel": "images/hamsi-tava.webp", "temsili": true },
+        { "ad": "1 Porsiyon Sardalya Tava", "aciklama": "Salata ve turşu ile.", "fiyat": 350, "gorsel": "images/sardalya-tava.webp", "temsili": true },
+        { "ad": "1 Porsiyon Levrek", "aciklama": "Salata ve turşu ile.", "fiyat": 450, "gorsel": "images/levrek.webp", "temsili": true },
+        { "ad": "1 Porsiyon Çipura", "aciklama": "Salata ve turşu ile.", "fiyat": 400, "gorsel": "images/cipura.webp", "temsili": true }
+      ]
+    },
+    {
+      "id": "kilogramlik",
+      "ad": "Kilogramlık",
+      "urunler": [
+        { "ad": "1 kg Pişirilmiş Sardalya", "aciklama": "Salata ve turşu ile.", "fiyat": 600, "gorsel": "images/kg-sardalya.webp", "temsili": true },
+        { "ad": "1 kg Pişirilmiş Hamsi", "aciklama": "Salata ve turşu ile.", "fiyat": 600, "gorsel": "images/kg-hamsi.webp", "temsili": true },
+        { "ad": "1 kg Pişirilmiş Çipura", "aciklama": "Salata ve turşu ile.", "fiyat": 900, "gorsel": "images/kg-cipura.webp", "temsili": true },
+        { "ad": "1 kg Pişirilmiş Levrek", "aciklama": "Salata ve turşu ile.", "fiyat": 1000, "gorsel": "images/kg-levrek.webp", "temsili": true }
+      ]
+    },
+    {
+      "id": "icecekler",
+      "ad": "İçecekler",
+      "urunler": [
+        { "ad": "Su", "aciklama": "Şişe su.", "fiyat": 30, "gorsel": "images/su.webp", "temsili": true },
+        { "ad": "Pepsi 330 ml", "aciklama": "Kutu, 330 ml.", "fiyat": 80, "gorsel": "images/pepsi-330-ml.webp", "temsili": true },
+        { "ad": "Pepsi 1 L", "aciklama": "Şişe, 1 litre.", "fiyat": 120, "gorsel": "images/pepsi-1-l.webp", "temsili": true },
+        { "ad": "Küçük Şalgam", "aciklama": "Küçük şişe.", "fiyat": 50, "gorsel": "images/kucuk-salgam.webp", "temsili": true },
+        { "ad": "Şalgam 1 L", "aciklama": "Şişe, 1 litre.", "fiyat": 100, "gorsel": "images/salgam-1-l.webp", "temsili": true }
+      ]
+    }
+  ]
+}
